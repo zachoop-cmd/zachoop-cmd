@@ -6,7 +6,7 @@ South Nowra, NSW, Australia
 
 [LinkedIn](https://linkedin.com/in/zachary-hooper-05696420a) · [Website](https://zachoop-cmd.github.io)
 
-Consultative salesperson with 6+ years in South Coast residential construction. I moved from building design to estimating, and I sell new homes at Hotondo Homes South Coast. I also sell websites and video on commission for Shockwave Media and Mainframe Media.
+Consultative salesperson with 6+ years in South Coast residential construction. I moved from building design to estimating, and I sell new homes at Hotondo Homes South Coast. I also sell websites and video on commission, working with Shockwave Media and Mainframe Media.
 
 I build and run my own systems alongside that work. I can talk with a builder or an estimator in the language of the job, and I can show the automation behind the sales process.
 
@@ -41,7 +41,7 @@ Onboarding quizzes and AI-generated portraits for an online community.
 ## Current work
 
 - **Hotondo Homes South Coast** — new home sales
-- **Shockwave Media and Mainframe Media** — commission sales for websites and video
+- **Shockwave Media and Mainframe Media** — working with them on commission sales for websites and video
 
 ## Contact
 
